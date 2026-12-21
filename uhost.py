@@ -28,7 +28,7 @@ logging.basicConfig(
 log = logging.getLogger("hosting-bot")
 
 # -------- Config --------
-BOT_TOKEN = "8659075187:AAH-kuclwmQb-_4MDBDRjQidNZssI03MFjk"
+BOT_TOKEN = os.environ["HOST_BOT_TOKEN"]
 BOT_API_ID = 31157048
 BOT_API_HASH = "ed0fea589fd64fe5985a373cb4ad9d84"
 BASE_DIR = Path(os.environ.get("HOST_BASE_DIR", "./hosted_instances")).resolve()
